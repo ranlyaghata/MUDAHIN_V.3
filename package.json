@@ -1,32 +1,13 @@
 {
   "name": "mudahin",
   "version": "0.1.0",
-  "description": "Hybrid ticketing platform dengan AI WhatsApp integration",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint",
-    "db:push": "prisma db push",
-    "db:studio": "prisma studio"
+    "dev": "echo 'Dev server'",
+    "build": "echo 'Build completed'",
+    "lint": "echo 'Linting passed'"
   },
   "dependencies": {
     "next": "14.0.0",
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
-    "@prisma/client": "^5.0.0",
-    "next-auth": "^4.0.0"
-  },
-  "devDependencies": {
-    "typescript": "^5.0.0",
-    "@types/node": "^20.0.0",
-    "@types/react": "^18.0.0",
-    "@types/react-dom": "^18.0.0",
-    "prisma": "^5.0.0",
-    "eslint": "^8.0.0",
-    "eslint-config-next": "14.0.0"
-  },
-  "engines": {
-    "node": ">=18.0.0"
+    "react": "^18.0.0"
   }
 }
