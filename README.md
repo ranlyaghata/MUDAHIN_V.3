@@ -38,3 +38,4 @@ npx prisma db push
 
 # Run development server
 npm run dev
+ 
