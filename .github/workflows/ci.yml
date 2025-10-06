@@ -11,25 +11,34 @@ jobs:
     runs-on: ubuntu-latest
     
     steps:
-    # Step 1: Checkout code
+    # Step 1: Checkout code dengan path yang benar
     - name: Checkout code
       uses: actions/checkout@v4
+      with:
+        path: .  # INI YANG PERLU DITAMBAH!
+        
+    # Step 2: List files untuk debug
+    - name: List files
+      run: ls -la
       
-    # Step 2: Setup Node.js
+    # Step 3: Setup Node.js
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
         node-version: '18'
-        cache: 'npm'
         
-    # Step 3: Install dependencies
+    # Step 4: Install dependencies
     - name: Install dependencies
-      run: npm install
-      
-    # Step 4: Build project
+      run: |
+        echo "Current directory: $(pwd)"
+        echo "Files in directory:"
+        ls -la
+        npm install
+        
+    # Step 5: Build project
     - name: Build project
       run: npm run build
       
-    # Step 5: Run linting
+    # Step 6: Run linting
     - name: Run linting
       run: npm run lint
